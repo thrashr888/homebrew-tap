@@ -1,28 +1,28 @@
 class Agentkernel < Formula
   desc "Run AI coding agents in secure, isolated microVMs"
   homepage "https://thrashr888.github.io/agentkernel/"
-  version "0.21.7"
+  version "0.21.8"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thrashr888/agentkernel/releases/download/v0.21.7/agentkernel-darwin-arm64.tar.gz"
-      sha256 "dcebf78d0da317898ad2204651d0ef72c807d5277795a6bb232b6a9a53dee8a6"
+      url "https://github.com/thrashr888/agentkernel/releases/download/v0.21.8/agentkernel-darwin-arm64.tar.gz"
+      sha256 "7c87d4ef438f6abe8a43ad36faa202d473519be282160d6add1cd84d98fe9ef5"
     end
     on_intel do
-      url "https://github.com/thrashr888/agentkernel/releases/download/v0.21.7/agentkernel-darwin-x64.tar.gz"
-      sha256 "48b93d78f09e452f03df7711ee90723ccbb72aea0db9671fc55c9395e0bcace9"
+      url "https://github.com/thrashr888/agentkernel/releases/download/v0.21.8/agentkernel-darwin-x64.tar.gz"
+      sha256 "8ea3ae54f6b04e80fabbe4a835b5abb5f66df5510b07e5b8a3c905f72d271e40"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thrashr888/agentkernel/releases/download/v0.21.7/agentkernel-linux-arm64.tar.gz"
-      sha256 "0caed75140ca2d7e9bf1961023bb2c4c65eaa9fcddeb93aa831bb3c4f8ec8dee"
+      url "https://github.com/thrashr888/agentkernel/releases/download/v0.21.8/agentkernel-linux-arm64.tar.gz"
+      sha256 "f7bb4151cbbb98f20d27a1c4448ddd308e2ca77a979fbc21644e6f028340a14e"
     end
     on_intel do
-      url "https://github.com/thrashr888/agentkernel/releases/download/v0.21.7/agentkernel-linux-x64.tar.gz"
-      sha256 "4d150d275f12f93c850738c1f1bd2c3a8cf1279175d503ca2638df90c4c1cc9e"
+      url "https://github.com/thrashr888/agentkernel/releases/download/v0.21.8/agentkernel-linux-x64.tar.gz"
+      sha256 "ee95b2996dad87fadc7eedb615f763843b9c615d4ba713af56c5fae39ed3ecfc"
     end
   end
 
