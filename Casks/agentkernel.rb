@@ -1,12 +1,12 @@
 cask "agentkernel" do
-  version "0.21.9"
+  version "0.21.10"
 
   on_arm do
-    sha256 "30e0066530829ae32277dd3249a1a3d387e1d7854202828afd39f2135e401ff2"
+    sha256 "acb219cde9ed7a2d538a0aa0309bf0c83117dc8f3c72059949b7c53ae0935557"
     url "https://github.com/thrashr888/agentkernel/releases/download/v#{version}/AgentKernel_#{version}_aarch64-arm64.dmg"
   end
   on_intel do
-    sha256 "6131fa0ce78c25918f04e6d680c770fcdb4632006773f95dcf2aaa85baf3e016"
+    sha256 "2c65f251b6a59d78897798b46f88fc921d0e5f97834499434559ac4584a7e5c0"
     url "https://github.com/thrashr888/agentkernel/releases/download/v#{version}/AgentKernel_#{version}_x64-x64.dmg"
   end
 
